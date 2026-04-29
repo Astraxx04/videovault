@@ -1,0 +1,16 @@
+# Compiled binary
+bin/
+
+# macOS
+.DS_Store
+
+# Go test cache / coverage
+*.test
+*.out
+coverage.html
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
